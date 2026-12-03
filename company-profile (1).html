@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kopi Senja – Company Profile</title>
+<meta name="description" content="Kopi Senja, minuman kopi dan teh dengan bahan lokal pilihan.">
+<style>
+  :root{--cream:#fbf5ec;--brown:#3b2418;--caramel:#c8813a;--soft:#f0e4d2;--text:#3a2c25;--muted:#7a675b}
+  *{box-sizing:border-box;margin:0}
+  html{scroll-behavior:smooth}
+  body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--cream);color:var(--text);line-height:1.6}
+  h1,h2,h3{font-family:Georgia,"Times New Roman",serif;color:var(--brown);line-height:1.2}
+  .wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+  section{padding:64px 0}
+  .label{color:var(--caramel);font-weight:700;letter-spacing:.12em;font-size:.8rem;text-transform:uppercase;margin-bottom:8px}
+  h2{font-size:2rem;margin-bottom:12px}
+  .lead{color:var(--muted);max-width:620px}
+
+  nav{position:sticky;top:0;background:rgba(251,245,236,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--soft);z-index:5}
+  nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
+  .logo{font-family:Georgia,serif;font-weight:700;font-size:1.3rem;color:var(--brown);text-decoration:none}
+  nav ul{list-style:none;display:flex;gap:16px;padding:0;flex-wrap:wrap}
+  nav a{color:var(--text);text-decoration:none;font-size:.95rem}
+  nav ul a:hover{color:var(--caramel)}
+
+  .hero{background:var(--brown);color:#fff;padding:80px 0;text-align:center}
+  .hero h1{color:#fff;font-size:clamp(2.2rem,7vw,3.6rem);margin-bottom:14px}
+  .hero p{max-width:560px;margin:0 auto 26px;color:#e7d6c4}
+  .btn{display:inline-block;background:var(--caramel);color:#fff;text-decoration:none;padding:13px 26px;border-radius:999px;font-weight:700}
+  .btn:hover{background:#b3712f}
+  .hero .emoji{font-size:3.5rem;margin-bottom:10px}
+
+  .about{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:24px}
+  .box{background:#fff;border:1px solid var(--soft);border-radius:16px;padding:22px}
+  .box h3{margin-bottom:8px;font-size:1.2rem}
+  .box ul{padding-left:18px;color:var(--muted)}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin-top:28px}
+  .produk{background:#fff;border:1px solid var(--soft);border-radius:16px;overflow:hidden}
+  .produk .gambar{height:130px;display:grid;place-items:center;font-size:3.4rem;background:var(--soft)}
+  .produk .isi{padding:16px}
+  .produk h3{font-size:1.1rem}
+  .produk p{color:var(--muted);font-size:.92rem;margin:4px 0 10px}
+  .harga{font-weight:700;color:var(--caramel)}
+
+  .alt{background:var(--soft)}
+  .alt .box{background:var(--cream)}
+  .ikon{font-size:1.8rem;margin-bottom:6px}
+
+  .tim .orang{text-align:center}
+  .foto{width:84px;height:84px;border-radius:50%;background:var(--caramel);color:#fff;display:grid;place-items:center;font-weight:700;font-size:1.6rem;margin:0 auto 10px}
+  .orang small{color:var(--muted)}
+
+  .kontak{background:var(--brown);color:#e7d6c4}
+  .kontak h2{color:#fff}
+  .kontak .box{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.12);color:#e7d6c4}
+  .kontak .box h3{color:#fff}
+  .kontak a{color:#f3c28b}
+  footer{background:#2a190f;color:#a99484;text-align:center;padding:18px;font-size:.85rem}
+
+  @media (max-width:640px){
+    section{padding:48px 0}
+    .about{grid-template-columns:1fr}
+    nav ul{gap:12px}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#beranda">☕ Kopi Senja</a>
+    <ul>
+      <li><a href="#tentang">Tentang</a></li>
+      <li><a href="#produk">Produk</a></li>
+      <li><a href="#keunggulan">Keunggulan</a></li>
+      <li><a href="#tim">Tim</a></li>
+      <li><a href="#kontak">Kontak</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- BERANDA -->
+<header class="hero" id="beranda">
+  <div class="wrap">
+    <div class="emoji">☕</div>
+    <h1>Kopi Senja</h1>
+    <p>Minuman kopi dan teh dengan bahan lokal pilihan, dibuat segar setiap hari untuk menemani harimu.</p>
+    <a class="btn" href="#produk">Lihat menu</a>
+  </div>
+</header>
+
+<!-- TENTANG -->
+<section id="tentang">
+  <div class="wrap">
+    <div class="label">Tentang kami</div>
+    <h2>Dari dapur kecil menjadi kopi favorit</h2>
+    <p class="lead">Kopi Senja berdiri pada tahun 2024 dengan satu tujuan: menghadirkan minuman enak dengan harga yang bersahabat untuk pelajar dan masyarakat umum. Kami memakai biji kopi dan teh dari petani lokal.</p>
+    <div class="about">
+      <div class="box">
+        <h3>Visi</h3>
+        <p style="color:var(--muted)">Menjadi merek minuman lokal yang dikenal karena rasa, kualitas, dan kepedulian pada petani.</p>
+      </div>
+      <div class="box">
+        <h3>Misi</h3>
+        <ul>
+          <li>Menggunakan bahan baku lokal berkualitas.</li>
+          <li>Menjaga kebersihan dan kesegaran produk.</li>
+          <li>Memberi harga yang terjangkau.</li>
+          <li>Mendukung petani dan UMKM sekitar.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUK -->
+<section class="alt" id="produk">
+  <div class="wrap">
+    <div class="label">Produk kami</div>
+    <h2>Menu andalan</h2>
+    <p class="lead">Pilihan minuman yang paling sering dipesan pelanggan.</p>
+    <div class="grid">
+      <article class="produk">
+        <div class="gambar">🧋</div>
+        <div class="isi"><h3>Es Kopi Susu Senja</h3><p>Espresso, susu segar, dan gula aren.</p><span class="harga">Rp 15.000</span></div>
+      </article>
+      <article class="produk">
+        <div class="gambar">🍵</div>
+        <div class="isi"><h3>Teh Tarik Aren</h3><p>Teh pekat dengan susu dan gula aren.</p><span class="harga">Rp 12.000</span></div>
+      </article>
+      <article class="produk">
+        <div class="gambar">🥤</div>
+        <div class="isi"><h3>Es Teh Lemon</h3><p>Teh dingin segar dengan perasan lemon.</p><span class="harga">Rp 8.000</span></div>
+      </article>
+      <article class="produk">
+        <div class="gambar">🍫</div>
+        <div class="isi"><h3>Cokelat Dingin</h3><p>Cokelat pekat dengan susu dan es batu.</p><span class="harga">Rp 14.000</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- KEUNGGULAN -->
+<section id="keunggulan">
+  <div class="wrap">
+    <div class="label">Kenapa Kopi Senja</div>
+    <h2>Keunggulan kami</h2>
+    <div class="grid">
+      <div class="box"><div class="ikon">🌱</div><h3>Bahan lokal</h3><p style="color:var(--muted)">Kopi dan teh dari petani sekitar.</p></div>
+      <div class="box"><div class="ikon">💰</div><h3>Harga terjangkau</h3><p style="color:var(--muted)">Enak tanpa bikin kantong kering.</p></div>
+      <div class="box"><div class="ikon">🧼</div><h3>Higienis</h3><p style="color:var(--muted)">Dibuat bersih dan segar setiap hari.</p></div>
+      <div class="box"><div class="ikon">🚚</div><h3>Pesan antar</h3><p style="color:var(--muted)">Bisa dipesan lewat WhatsApp.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TIM -->
+<section class="alt tim" id="tim">
+  <div class="wrap">
+    <div class="label">Tim kami</div>
+    <h2>Orang di balik Kopi Senja</h2>
+    <div class="grid">
+      <!-- GANTI nama dan jabatan dengan anggota kelompokmu -->
+      <div class="box orang"><div class="foto">SF</div><h3>Shafa Fitria Ramadhani</h3><small>Pemilik dan pendiri</small></div>
+      <div class="box orang"><div class="foto">BS</div><h3>Budi Santoso</h3><small>Kepala produksi</small></div>
+      <div class="box orang"><div class="foto">SA</div><h3>Siti Aisyah</h3><small>Pemasaran</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- KONTAK -->
+<section class="kontak" id="kontak">
+  <div class="wrap">
+    <div class="label">Hubungi kami</div>
+    <h2>Mau pesan atau kerja sama?</h2>
+    <div class="grid">
+      <div class="box"><h3>📍 Alamat</h3><p>Jl. Contoh No. 12<br>Jawa Barat</p></div>
+      <div class="box"><h3>📞 WhatsApp</h3><p><a href="https://wa.me/6281234567890">0812-3456-7890</a></p></div>
+      <div class="box"><h3>🕒 Jam buka</h3><p>Setiap hari<br>10.00 – 21.00</p></div>
+      <div class="box"><h3>📧 Email</h3><p><a href="mailto:halo@kopisenja.id">halo@kopisenja.id</a></p></div>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Kopi Senja. Dibuat oleh Shafa Fitria Ramadhani untuk tugas ujian praktik.</footer>
+
+</body>
+</html>

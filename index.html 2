@@ -186,10 +186,10 @@
     <div class="label">Hubungi kami</div>
     <h2>Mau pesan atau kerja sama?</h2>
     <div class="grid">
-      <div class="box"><h3>📍 Alamat</h3><p>Jl. Contoh No. 12<br>Jawa Barat</p></div>
-      <div class="box"><h3>📞 WhatsApp</h3><p><a href="https://wa.me/6281234567890">0812-3456-7890</a></p></div>
+      <div class="box"><h3>📍 Alamat</h3><p>Jl. Cimaung No. 12<br>Jawa Barat</p></div>
+      <div class="box"><h3>📞 WhatsApp</h3><p><a href="https://wa.me/085800132799">0858-0013-2799</a></p></div>
       <div class="box"><h3>🕒 Jam buka</h3><p>Setiap hari<br>10.00 – 21.00</p></div>
-      <div class="box"><h3>📧 Email</h3><p><a href="mailto:halo@kopisenja.id">halo@kopisenja.id</a></p></div>
+      <div class="box"><h3>📧 Email</h3><p><a href="mailto:shafafitriaramadani272@gmail.com">shafafitriaramadani272@gmail.com</a></p></div>
     </div>
 
     <form class="form" id="formPesan" novalidate>
@@ -212,8 +212,8 @@
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
 <script>
   // ====== GANTI DENGAN MILIK KAMU (Supabase > Project Settings > API) ======
-  const SUPABASE_URL = "https://XXXXXXXX.supabase.co";
-  const SUPABASE_KEY = "ISI_ANON_PUBLIC_KEY_KAMU";
+  const SUPABASE_URL = "https://gkgrbsnejfmzjgzgxsww.supabase.co";
+  const SUPABASE_KEY = "sb_publishable_EGe3bjpUmPze8Avhrz00XQ_xA7f6ZWp";
   // ========================================================================
 
   const form = document.getElementById("formPesan");
